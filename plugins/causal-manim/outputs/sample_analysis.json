@@ -1,0 +1,192 @@
+{
+  "input_file": "C:\\Users\\JEEVANLAROSH\\Documents\\GitHub\\Raj_Communication\\CausalManim\\plugins\\causal-manim\\examples\\sample_marketing.csv",
+  "sheet": null,
+  "row_count": 10,
+  "model_row_count": 10,
+  "columns": [
+    "ad_spend",
+    "sales",
+    "price",
+    "season",
+    "discount"
+  ],
+  "target": "sales",
+  "treatment": "ad_spend",
+  "controls": [
+    "price",
+    "season",
+    "discount"
+  ],
+  "preview": [
+    {
+      "ad_spend": 10,
+      "sales": 105,
+      "price": 8,
+      "season": "winter",
+      "discount": 1
+    },
+    {
+      "ad_spend": 12,
+      "sales": 109,
+      "price": 8,
+      "season": "winter",
+      "discount": 0
+    },
+    {
+      "ad_spend": 14,
+      "sales": 114,
+      "price": 7,
+      "season": "spring",
+      "discount": 1
+    },
+    {
+      "ad_spend": 16,
+      "sales": 121,
+      "price": 7,
+      "season": "spring",
+      "discount": 0
+    },
+    {
+      "ad_spend": 18,
+      "sales": 129,
+      "price": 6,
+      "season": "summer",
+      "discount": 1
+    }
+  ],
+  "encoded_preview": [
+    {
+      "ad_spend": 10,
+      "price": 8,
+      "discount": 1,
+      "season_summer": false,
+      "season_winter": true
+    },
+    {
+      "ad_spend": 12,
+      "price": 8,
+      "discount": 0,
+      "season_summer": false,
+      "season_winter": true
+    },
+    {
+      "ad_spend": 14,
+      "price": 7,
+      "discount": 1,
+      "season_summer": false,
+      "season_winter": false
+    },
+    {
+      "ad_spend": 16,
+      "price": 7,
+      "discount": 0,
+      "season_summer": false,
+      "season_winter": false
+    },
+    {
+      "ad_spend": 18,
+      "price": 6,
+      "discount": 1,
+      "season_summer": true,
+      "season_winter": false
+    }
+  ],
+  "model_features": [
+    "intercept",
+    "ad_spend",
+    "price",
+    "discount",
+    "season_spring",
+    "season_summer",
+    "season_winter"
+  ],
+  "plot_points": [
+    {
+      "x": 10.0,
+      "y": 105.0
+    },
+    {
+      "x": 12.0,
+      "y": 109.0
+    },
+    {
+      "x": 14.0,
+      "y": 114.0
+    },
+    {
+      "x": 16.0,
+      "y": 121.0
+    },
+    {
+      "x": 18.0,
+      "y": 129.0
+    },
+    {
+      "x": 20.0,
+      "y": 134.0
+    },
+    {
+      "x": 22.0,
+      "y": 141.0
+    },
+    {
+      "x": 24.0,
+      "y": 147.0
+    },
+    {
+      "x": 26.0,
+      "y": 154.0
+    },
+    {
+      "x": 28.0,
+      "y": 160.0
+    }
+  ],
+  "missing_values": {
+    "ad_spend": 0,
+    "sales": 0,
+    "price": 0,
+    "season": 0,
+    "discount": 0
+  },
+  "correlation": 0.998657,
+  "r_squared": 0.999209,
+  "coefficients": [
+    {
+      "feature": "intercept",
+      "coefficient": 0.869954
+    },
+    {
+      "feature": "ad_spend",
+      "coefficient": 4.737046
+    },
+    {
+      "feature": "price",
+      "coefficient": 6.448186
+    },
+    {
+      "feature": "discount",
+      "coefficient": 3.874093
+    },
+    {
+      "feature": "season_spring",
+      "coefficient": -1.5
+    },
+    {
+      "feature": "season_summer",
+      "coefficient": 0.0
+    },
+    {
+      "feature": "season_winter",
+      "coefficient": 0.5
+    }
+  ],
+  "narrative": [
+    "Started with 10 raw rows and 5 columns.",
+    "Focused on treatment `ad_spend` and outcome `sales`.",
+    "Adjusted for 3 control variables: price, season, discount.",
+    "The regression coefficient for `ad_spend` is 4.737046, which is the estimated change in the outcome after adjustment.",
+    "This is an observational estimate and should be paired with causal assumptions before making strong causal claims."
+  ],
+  "causal_warning": "Regression can adjust for observed confounders, but causality still depends on assumptions, design, and domain knowledge."
+}

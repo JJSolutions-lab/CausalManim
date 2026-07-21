@@ -1,0 +1,26 @@
+{
+  "name": "causal-manim",
+  "version": "0.1.0",
+  "description": "Turn CSV and Excel data into causal inference walkthroughs and Manim scenes.",
+  "author": {
+    "name": "Raj Communication"
+  },
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Causal Manim",
+    "shortDescription": "Explain causal AI from raw tabular data with animation-ready outputs.",
+    "longDescription": "Causal Manim helps inspect CSV or XLSX data, fit a regression-style causal summary, and generate Manim scenes that teach how causal AI moves from raw observations to plausible causal claims.",
+    "developerName": "Raj Communication",
+    "category": "Data Science",
+    "capabilities": [
+      "Analyze datasets",
+      "Generate explanations",
+      "Create Manim scripts"
+    ],
+    "defaultPrompt": [
+      "Analyze this CSV for treatment, outcome, and controls.",
+      "Generate a Manim scene that explains the causal workflow.",
+      "Turn this Excel sheet into a causal inference walkthrough."
+    ]
+  }
+}
